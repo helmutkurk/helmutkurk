@@ -2,7 +2,7 @@
 
 B.Sc. Information Systems (Wirtschaftsinformatik) student at the Technical University of Munich, graduating in early 2027.
 I work as a freelance software engineer: I build mobile features in Flutter and help companies use large language models to improve their business processes.
-In my own time I run Claude Code and Codex as a small team that shares one memory, with hooks and rules I write myself, and I am building local AI agents for more privacy and personalization.
+In my free time I experiment with my own projects and try to learn everyday more.
 Raised in Colombia, based in Munich; I work in Spanish, German and English.
 
 ## Projects
