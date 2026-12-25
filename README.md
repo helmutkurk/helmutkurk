@@ -2,12 +2,24 @@
 
 B.Sc. Information Systems (Wirtschaftsinformatik) student at the Technical University of Munich, graduating in early 2027.
 I work as a freelance software engineer: I build mobile features in Flutter and help companies use large language models to improve their business processes.
-In my free time I experiment with my own projects and try to learn everyday more.
+In my free time I experiment with my own projects and try to learn more every day.
 Raised in Colombia, based in Munich; I work in Spanish, German and English.
 
 ## Projects
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/helmutkurk/shelfie">Shelfie</a></h3>
+      <p>A person near a shop sends a live, geofenced photo of a shelf, a vision model checks it, and a brand's payment is released from escrow only for a verified result. Built by a team of four in two days; I was responsible for the web apps and the infrastructure. Second place, Cardano track, TUM Blockchain &amp; AI Hackathon 2026.</p>
+      <p>Hackathon · TypeScript · Cardano testnet</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/helmutkurk/pulso">Pulso</a></h3>
+      <p>A local-first health dashboard for a wearable strap. It reads the strap over Bluetooth LE, stores the data in SQLite and shows each metric with its method and source. Built with AI coding agents.</p>
+      <p>Open source (MIT) · Python · FastAPI · React · SQLite</p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/helmutkurk/ALDIA">Aldia</a></h3>
@@ -16,7 +28,7 @@ Raised in Colombia, based in Munich; I work in Spanish, German and English.
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/helmutkurk/medBot">medBot</a></h3>
-      <p>A voice patient that medical students can interview. Synthetic cases, distinct personalities, selective disclosure and a background consistency guard. Built at hackaTUM 2026 for the Avelios "Virtual Interview Patient" challenge.</p>
+      <p>A voice patient that medical students can interview. Synthetic cases, distinct personalities, selective disclosure and a background consistency guard. One of two prototypes built by our team of four at hackaTUM 2026 for the Avelios "Virtual Interview Patient" challenge.</p>
       <p>Hackathon · Next.js · OpenAI Realtime · TypeScript</p>
     </td>
   </tr>
